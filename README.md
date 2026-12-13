@@ -4,7 +4,7 @@ This repository hosts scripts and data for a computational humanities project fo
 
 ## Project Overview
 
-This project begins by parsing and structuring the XML files of the Hebrew Bible into a machine-readable format. The next steps include building word embeddings and conducting0data science experiments—ranging from textual analysis and clustering to visualization and machine learning.
+This project begins by parsing and structuring the XML files of the Hebrew Bible into a machine-readable format. The next steps include building word embeddings and conducting data science experiments—ranging from textual analysis and clustering to visualization and machine learning.
 
 The ultimate aim is to uncover linguistic, literary, and historical patterns within the text, leveraging computational tools to enrich understanding and scholarship in the humanities.
 
